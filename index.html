@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Turismo Natural en Ecuador</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Turismo Natural en Ecuador</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#lugares">Lugares</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h2>Descubre la belleza natural del Ecuador</h2>
+    <p>Ecuador es un país lleno de biodiversidad, paisajes únicos y aventuras inolvidables.</p>
+  </section>
+
+  <section id="lugares">
+    <h2>Lugares recomendados</h2>
+    <ul>
+      <li>Islas Galápagos</li>
+      <li>Parque Nacional Yasuní</li>
+      <li>Volcán Cotopaxi</li>
+    </ul>
+  </section>
+
+  <section id="galeria">
+    <h2>Galería de imágenes</h2>
+    <div class="galeria">
+      <img src="img/galapagos.jpg" alt="Islas Galápagos">
+      <img src="img/yasuni.jpg" alt="Parque Yasuní">
+      <img src="img/cotopaxi.jpg" alt="Volcán Cotopaxi">
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Para más información, escríbenos a <strong>info@ecuaturismo.com</strong></p>
+    <button onclick="mostrarAlerta()">Haz clic aquí</button>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Turismo Natural Ecuador</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<script>
+  function mostrarAlerta() {
+    alert("Gracias por tu interés en el turismo natural en Ecuador.");
+  }
